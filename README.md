@@ -17,7 +17,7 @@ don't allow this because they don't work on a level of individual jobs or steps.
 
 The action executes with the GitHub runner’s embedded Node.js 24 runtime (`runs.using: node24`). Its patch version is supplied by GitHub Actions; adopting this change requires consumers to update their action ref and confirm a patched runner.
 
-Use Node.js 26.13.1 (`nvm use`) and npm for local builds and tests. CI uses the same
+Use Node.js 26.15.0 (`nvm use`) and npm for local builds and tests. CI uses the same
 version. The bundled action is also smoke-tested with the patched Node.js 24 release;
 GitHub-hosted execution must confirm the runner supplies that patch or a later one.
 
